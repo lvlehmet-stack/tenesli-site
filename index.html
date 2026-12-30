@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenesli — Bozcaada’nın hafızasından tasarımlar (test sürümü)</title>
+  <meta name="description" content="Tenesli, Bozcaada’nın, antik adıyla Tenedos’un kültürel hafızasından beslenen bir tasarım markası. Hikâyemiz, ada ve tasarım arşivimiz.">
+  <!-- TASLAK: yayına alırken robots satırını ve .taslak-bant'ı kaldırın -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F2EDE4">
+  <link rel="icon" type="image/png" href="assets/img/cizim/cift-yuz.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- media=print + onload: yazı tipi sunucusu yanıt vermezse sayfa beklemeden açılır -->
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&display=swap">
+  <link rel="preload" as="image" href="assets/img/cizim/kanatlar.png">
+  <link rel="stylesheet" href="assets/css/site.css?v=4">
+</head>
+<body>
+  <a class="atla" href="#icerik" data-i18n="atla">İçeriğe geç</a>
+  <div class="taslak-bant" data-i18n="taslak">TEST SÜRÜMÜ</div>
+
+  <header class="ust" id="ust">
+    <div class="ust-ic kap">
+      <a class="logo" href="#basa" aria-label="Tenesli">TENESL<span class="logo-i">İ</span></a>
+      <nav class="menu" data-i18n-attr="aria-label:nav.ana">
+        <ul>
+          <li><a href="#hikaye" data-i18n="nav.hikaye">Hikâyemiz</a></li>
+          <li><a href="#ada" data-i18n="nav.ada">Ada ve Hafıza</a></li>
+          <li><a href="#arsiv" data-i18n="nav.arsiv">Tasarım Arşivi</a></li>
+          <li><a href="#iletisim" data-i18n="nav.iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="dil" role="group" aria-label="Dil / Language">
+        <button type="button" data-dil="tr" lang="tr">TR</button><span aria-hidden="true">/</span><button type="button" data-dil="en" lang="en">EN</button>
+      </div>
+      <button type="button" class="menu-ac" aria-expanded="false" aria-controls="mobil-menu">
+        <span class="menu-ac-yazi" data-i18n="nav.menu">Menü</span>
+        <span class="menu-ac-cizgi" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobil-menu" id="mobil-menu" hidden>
+    <nav data-i18n-attr="aria-label:nav.ana">
+      <ol>
+        <li><a href="#hikaye"><span class="no">01</span><span data-i18n="nav.hikaye">Hikâyemiz</span></a></li>
+        <li><a href="#ada"><span class="no">02</span><span data-i18n="nav.ada">Ada ve Hafıza</span></a></li>
+        <li><a href="#arsiv"><span class="no">03</span><span data-i18n="nav.arsiv">Tasarım Arşivi</span></a></li>
+        <li><a href="#iletisim"><span class="no">04</span><span data-i18n="nav.iletisim">İletişim</span></a></li>
+      </ol>
+    </nav>
+    <p class="mobil-menu-motto" data-i18n="alt.motto">Tek kanat uçamayız.</p>
+  </div>
+
+  <main id="icerik">
+
+    <!-- KAPAK -->
+    <section class="hero" id="basa">
+      <div class="kap hero-ic">
+        <p class="ust-yazi" data-i18n="hero.ust">Bozcaada · Tenedos</p>
+        <div class="hero-kanat" role="img" data-i18n-attr="aria-label:hero.cizim">
+          <span class="cizim cizim--kanatlar"></span>
+        </div>
+        <h1 class="hero-baslik" data-i18n="hero.baslik">Tek kanat<br class="kir"> uçamayız.</h1>
+        <p class="hero-alt" data-i18n="hero.alt">Bir adanın taşından, rüzgârından ve hafızasından doğan tasarımlar.</p>
+        <a class="hero-asagi" href="#hikaye"><span data-i18n="hero.asagi">Hikâyeye in</span><span class="ok" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <!-- GİRİŞ -->
+    <section class="giris kap" aria-label="Tenedos">
+      <p class="giris-metin gor" data-i18n="giris.metin"></p>
+    </section>
+
+    <!-- HİKÂYEMİZ -->
+    <section class="hikaye kap" id="hikaye" aria-labelledby="hikaye-baslik">
+      <figure class="hikaye-foto gor">
+        <img src="assets/img/foto/hikaye-fener-500.jpg"
+             srcset="assets/img/foto/hikaye-fener-500.jpg 500w, assets/img/foto/hikaye-fener-900.jpg 897w"
+             sizes="(min-width: 900px) 30vw, 62vw"
+             width="500" height="1142" loading="lazy" decoding="async"
+             data-i18n-attr="alt:hikaye.foto.alt" alt="">
+        <figcaption data-i18n="hikaye.foto"></figcaption>
+      </figure>
+      <div class="hikaye-metin">
+        <p class="etiket gor"><span class="no">01</span><span data-i18n="hikaye.etiket">Hikâyemiz</span></p>
+        <h2 id="hikaye-baslik" class="baslik gor" data-i18n="hikaye.baslik"></h2>
+        <div class="ornek-blok gor">
+          <span class="ornek-etiket" data-i18n="ornek"></span>
+          <p data-i18n="hikaye.p1"></p>
+          <p data-i18n="hikaye.p2"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASARIM KİMLİĞİ -->
+    <section class="kimlik" id="kimlik" aria-labelledby="kimlik-baslik">
+      <div class="kap kimlik-ic">
+        <figure class="kimlik-portre gor">
+          <span class="cizim cizim--portre" role="img" data-i18n-attr="aria-label:kimlik.portre.alt"></span>
+          <figcaption data-i18n="kimlik.portre"></figcaption>
+        </figure>
+        <div class="kimlik-metin">
+          <p class="etiket gor" data-i18n="kimlik.etiket"></p>
+          <h2 id="kimlik-baslik" class="baslik gor" data-i18n="kimlik.baslik"></h2>
+          <p class="gor" data-i18n="kimlik.p1"></p>
+          <p class="gor" data-i18n="kimlik.p2"></p>
+          <h3 class="isaretler-baslik gor" data-i18n="kimlik.isaretler"></h3>
+          <ul class="isaretler">
+            <li class="gor">
+              <span class="isaret-ikon"><span class="cizim cizim--yuz"></span></span>
+              <h4 data-i18n="isaret.yuz.baslik"></h4>
+              <p data-i18n="isaret.yuz.metin"></p>
+            </li>
+            <li class="gor">
+              <span class="isaret-ikon"><span class="cizim cizim--kale"></span></span>
+              <h4 data-i18n="isaret.kale.baslik"></h4>
+              <p data-i18n="isaret.kale.metin"></p>
+            </li>
+            <li class="gor">
+              <span class="isaret-ikon"><span class="cizim cizim--fener"></span></span>
+              <h4 data-i18n="isaret.fener.baslik"></h4>
+              <p data-i18n="isaret.fener.metin"></p>
+            </li>
+            <li class="gor">
+              <span class="isaret-ikon"><span class="cizim cizim--ruzgar"></span></span>
+              <h4 data-i18n="isaret.ruzgar.baslik"></h4>
+              <p data-i18n="isaret.ruzgar.metin"></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADA VE HAFIZA -->
+    <section class="ada" id="ada" aria-labelledby="ada-baslik">
+      <div class="kap ada-ic">
+        <div class="ada-sol">
+        <div class="ada-metin">
+          <p class="etiket gor"><span class="no">02</span><span data-i18n="ada.etiket">Ada ve Hafıza</span></p>
+          <h2 id="ada-baslik" class="baslik gor" data-i18n="ada.baslik"></h2>
+          <p class="gor" data-i18n="ada.p1"></p>
+          <p class="gor" data-i18n="ada.p2"></p>
+        </div>
+        <figure class="ada-foto ada-foto--2 gor">
+          <img src="assets/img/foto/ada-kale-yansimasi-800.jpg"
+               srcset="assets/img/foto/ada-kale-yansimasi-800.jpg 800w, assets/img/foto/ada-kale-yansimasi-1200.jpg 1200w"
+               sizes="(min-width: 900px) 34vw, 82vw"
+               width="800" height="1067" loading="lazy" decoding="async"
+               data-i18n-attr="alt:ada.f3.alt" alt="">
+          <figcaption data-i18n="ada.f3"></figcaption>
+        </figure>
+        </div>
+        <div class="ada-sag">
+        <figure class="ada-foto ada-foto--1 gor">
+          <img src="assets/img/foto/ada-feribot-sb-800.jpg"
+               srcset="assets/img/foto/ada-feribot-sb-800.jpg 800w, assets/img/foto/ada-feribot-sb-1400.jpg 1200w"
+               sizes="(min-width: 900px) 46vw, 100vw"
+               width="800" height="1067" loading="lazy" decoding="async"
+               data-i18n-attr="alt:ada.f1.alt" alt="">
+          <figcaption data-i18n="ada.f1"></figcaption>
+        </figure>
+        <figure class="ada-foto ada-foto--3 gor">
+          <img src="assets/img/foto/ada-feribot-marti-800.jpg"
+               srcset="assets/img/foto/ada-feribot-marti-800.jpg 800w, assets/img/foto/ada-feribot-marti-1400.jpg 1199w"
+               sizes="(min-width: 900px) 30vw, 72vw"
+               width="800" height="1068" loading="lazy" decoding="async"
+               data-i18n-attr="alt:ada.f2.alt" alt="">
+          <figcaption data-i18n="ada.f2"></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASARIM ARŞİVİ -->
+    <section class="arsiv" id="arsiv" aria-labelledby="arsiv-baslik">
+      <div class="kap">
+        <div class="arsiv-ust">
+          <div>
+            <p class="etiket gor"><span class="no">03</span><span data-i18n="arsiv.etiket">Tasarım Arşivi</span></p>
+            <h2 id="arsiv-baslik" class="baslik gor" data-i18n="arsiv.baslik"></h2>
+          </div>
+          <p class="arsiv-giris gor" data-i18n="arsiv.p"></p>
+        </div>
+        <div class="filtre" role="group" data-i18n-attr="aria-label:arsiv.filtre" id="arsiv-filtre"></div>
+        <ul class="arsiv-izgara" id="arsiv-izgara"></ul>
+      </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section class="iletisim" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="kap iletisim-ic">
+        <div>
+          <p class="etiket gor"><span class="no">04</span><span data-i18n="iletisim.etiket">İletişim</span></p>
+          <h2 id="iletisim-baslik" class="baslik baslik--buyuk gor" data-i18n="iletisim.baslik"></h2>
+          <p class="iletisim-giris gor" data-i18n="iletisim.p"></p>
+        </div>
+        <dl class="iletisim-liste gor">
+          <div>
+            <dt data-i18n="iletisim.eposta"></dt>
+            <dd><span class="eklenecek" data-i18n="iletisim.eklenecek"></span></dd>
+          </div>
+          <div>
+            <dt data-i18n="iletisim.instagram"></dt>
+            <dd><span class="eklenecek" data-i18n="iletisim.eklenecek"></span></dd>
+          </div>
+          <div>
+            <dt data-i18n="iletisim.konum"></dt>
+            <dd data-i18n="iletisim.konum.deger"></dd>
+          </div>
+        </dl>
+        <p class="satis-notu gor" data-i18n="iletisim.satis"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <span class="cizim cizim--amblem" role="img" aria-label="ΤΕΝΕΔΟΣ"></span>
+      <p class="alt-motto" data-i18n="alt.motto"></p>
+      <div class="alt-satir">
+        <span data-i18n="alt.telif"></span>
+        <a href="#basa" data-i18n="alt.yukari"></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="detay" id="detay" aria-labelledby="detay-baslik">
+    <div class="detay-ust">
+      <button type="button" class="detay-kapat" data-kapat><span class="ok ok--geri" aria-hidden="true"></span><span data-i18n="arsiv.kapat">Arşive dön</span></button>
+      <span class="logo logo--kucuk" aria-hidden="true">TENESLİ</span>
+    </div>
+    <div class="detay-govde kap" id="detay-govde"></div>
+  </dialog>
+
+  <script src="assets/js/olculer.js?v=4"></script>
+  <script src="assets/js/icerik.js?v=4"></script>
+  <script src="assets/js/site.js?v=4"></script>
+</body>
+</html>

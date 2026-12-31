@@ -14,7 +14,7 @@
   <!-- media=print + onload: yazı tipi sunucusu yanıt vermezse sayfa beklemeden açılır -->
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&display=swap">
   <link rel="preload" as="image" href="assets/img/cizim/kanatlar.png">
-  <link rel="stylesheet" href="assets/css/site.css?v=4">
+  <link rel="stylesheet" href="assets/css/site.css?v=5">
 </head>
 <body>
   <a class="atla" href="#icerik" data-i18n="atla">İçeriğe geç</a>
@@ -63,7 +63,7 @@
           <span class="cizim cizim--kanatlar"></span>
         </div>
         <h1 class="hero-baslik" data-i18n="hero.baslik">Tek kanat<br class="kir"> uçamayız.</h1>
-        <p class="hero-alt" data-i18n="hero.alt">Bir adanın taşından, rüzgârından ve hafızasından doğan tasarımlar.</p>
+        <p class="hero-alt" data-i18n="hero.soz">Bir olursak var oluruz.</p>
         <a class="hero-asagi" href="#hikaye"><span data-i18n="hero.asagi">Hikâyeye in</span><span class="ok" aria-hidden="true"></span></a>
       </div>
     </section>
@@ -86,11 +86,19 @@
       <div class="hikaye-metin">
         <p class="etiket gor"><span class="no">01</span><span data-i18n="hikaye.etiket">Hikâyemiz</span></p>
         <h2 id="hikaye-baslik" class="baslik gor" data-i18n="hikaye.baslik"></h2>
-        <div class="ornek-blok gor">
-          <span class="ornek-etiket" data-i18n="ornek"></span>
-          <p data-i18n="hikaye.p1"></p>
-          <p data-i18n="hikaye.p2"></p>
-        </div>
+        <p class="gor" data-i18n="hikaye.p1"></p>
+        <p class="gor" data-i18n="hikaye.p2"></p>
+        <figure class="hikaye-eser gor">
+          <img src="assets/img/arsiv/kanat-eseri/neslihan-ve-kanatlar-700.jpg"
+               srcset="assets/img/arsiv/kanat-eseri/neslihan-ve-kanatlar-700.jpg 700w, assets/img/arsiv/kanat-eseri/neslihan-ve-kanatlar-1400.jpg 1125w"
+               sizes="(min-width: 900px) 52vw, 100vw"
+               width="700" height="416" loading="lazy" decoding="async"
+               data-i18n-attr="alt:hikaye.eser.alt" alt="">
+          <figcaption data-i18n="hikaye.eser"></figcaption>
+        </figure>
+        <p class="gor" data-i18n="hikaye.p3"></p>
+        <p class="gor" data-i18n="hikaye.p4"></p>
+        <blockquote class="hikaye-soz gor"><p data-i18n="hikaye.soz"></p><cite data-i18n="hikaye.imza"></cite></blockquote>
       </div>
     </section>
 
@@ -137,38 +145,150 @@
     <section class="ada" id="ada" aria-labelledby="ada-baslik">
       <div class="kap ada-ic">
         <div class="ada-sol">
-        <div class="ada-metin">
-          <p class="etiket gor"><span class="no">02</span><span data-i18n="ada.etiket">Ada ve Hafıza</span></p>
-          <h2 id="ada-baslik" class="baslik gor" data-i18n="ada.baslik"></h2>
-          <p class="gor" data-i18n="ada.p1"></p>
-          <p class="gor" data-i18n="ada.p2"></p>
-        </div>
-        <figure class="ada-foto ada-foto--2 gor">
-          <img src="assets/img/foto/ada-kale-yansimasi-800.jpg"
-               srcset="assets/img/foto/ada-kale-yansimasi-800.jpg 800w, assets/img/foto/ada-kale-yansimasi-1200.jpg 1200w"
-               sizes="(min-width: 900px) 34vw, 82vw"
-               width="800" height="1067" loading="lazy" decoding="async"
-               data-i18n-attr="alt:ada.f3.alt" alt="">
-          <figcaption data-i18n="ada.f3"></figcaption>
-        </figure>
+          <div class="ada-metin">
+            <p class="etiket gor"><span class="no">02</span><span data-i18n="ada.etiket">Ada ve Hafıza</span></p>
+            <h2 id="ada-baslik" class="baslik gor" data-i18n="ada.baslik"></h2>
+            <p class="gor" data-i18n="ada.p1"></p>
+            <p class="gor" data-i18n="ada.p2"></p>
+          </div>
+          <figure class="ada-foto ada-foto--duvar gor">
+            <img src="assets/img/foto/ada-kale-yansimasi-800.jpg"
+                 srcset="assets/img/foto/ada-kale-yansimasi-800.jpg 800w, assets/img/foto/ada-kale-yansimasi-1200.jpg 1200w"
+                 sizes="(min-width: 900px) 34vw, 82vw"
+                 width="800" height="1067" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.duvar.alt" alt="">
+            <figcaption data-i18n="ada.duvar"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--turbin gor">
+            <img src="assets/img/foto/ada-turbin-fener-700.jpg"
+                 srcset="assets/img/foto/ada-turbin-fener-700.jpg 700w, assets/img/foto/ada-turbin-fener-1400.jpg 945w"
+                 sizes="(min-width: 900px) 40vw, 100vw"
+                 width="700" height="1044" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.turbin.alt" alt="">
+            <figcaption data-i18n="ada.turbin"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--uzum gor">
+            <img src="assets/img/foto/ada-uzum-700.jpg"
+                 srcset="assets/img/foto/ada-uzum-700.jpg 700w, assets/img/foto/ada-uzum-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 26vw, 66vw"
+                 width="700" height="933" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.uzum.alt" alt="">
+            <figcaption data-i18n="ada.uzum"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--sokak gor">
+            <img src="assets/img/foto/ada-sokak-gece-700.jpg"
+                 srcset="assets/img/foto/ada-sokak-gece-700.jpg 700w, assets/img/foto/ada-sokak-gece-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 40vw, 100vw"
+                 width="700" height="933" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.sokak.alt" alt="">
+            <figcaption data-i18n="ada.sokak"></figcaption>
+          </figure>
         </div>
         <div class="ada-sag">
-        <figure class="ada-foto ada-foto--1 gor">
-          <img src="assets/img/foto/ada-feribot-sb-800.jpg"
-               srcset="assets/img/foto/ada-feribot-sb-800.jpg 800w, assets/img/foto/ada-feribot-sb-1400.jpg 1200w"
-               sizes="(min-width: 900px) 46vw, 100vw"
-               width="800" height="1067" loading="lazy" decoding="async"
-               data-i18n-attr="alt:ada.f1.alt" alt="">
-          <figcaption data-i18n="ada.f1"></figcaption>
-        </figure>
-        <figure class="ada-foto ada-foto--3 gor">
-          <img src="assets/img/foto/ada-feribot-marti-800.jpg"
-               srcset="assets/img/foto/ada-feribot-marti-800.jpg 800w, assets/img/foto/ada-feribot-marti-1400.jpg 1199w"
-               sizes="(min-width: 900px) 30vw, 72vw"
-               width="800" height="1068" loading="lazy" decoding="async"
-               data-i18n-attr="alt:ada.f2.alt" alt="">
-          <figcaption data-i18n="ada.f2"></figcaption>
-        </figure>
+          <figure class="ada-foto ada-foto--feribot gor">
+            <img src="assets/img/foto/ada-feribot-sb-800.jpg"
+                 srcset="assets/img/foto/ada-feribot-sb-800.jpg 800w, assets/img/foto/ada-feribot-sb-1400.jpg 1200w"
+                 sizes="(min-width: 900px) 46vw, 100vw"
+                 width="800" height="1067" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.feribot.alt" alt="">
+            <figcaption data-i18n="ada.feribot"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--marti gor">
+            <img src="assets/img/foto/ada-feribot-marti-800.jpg"
+                 srcset="assets/img/foto/ada-feribot-marti-800.jpg 800w, assets/img/foto/ada-feribot-marti-1400.jpg 1199w"
+                 sizes="(min-width: 900px) 30vw, 72vw"
+                 width="800" height="1068" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.marti.alt" alt="">
+            <figcaption data-i18n="ada.marti"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--toprak gor">
+            <img src="assets/img/foto/ada-kizil-toprak-700.jpg"
+                 srcset="assets/img/foto/ada-kizil-toprak-700.jpg 700w, assets/img/foto/ada-kizil-toprak-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 46vw, 100vw"
+                 width="700" height="646" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.toprak.alt" alt="">
+            <figcaption data-i18n="ada.toprak"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--kaya gor">
+            <img src="assets/img/foto/ada-kaya-sb-700.jpg"
+                 srcset="assets/img/foto/ada-kaya-sb-700.jpg 700w, assets/img/foto/ada-kaya-sb-1400.jpg 828w"
+                 sizes="(min-width: 900px) 27vw, 66vw"
+                 width="700" height="987" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.kaya.alt" alt="">
+            <figcaption data-i18n="ada.kaya"></figcaption>
+          </figure>
+          <figure class="ada-foto ada-foto--bagbozumu gor">
+            <img src="assets/img/foto/ada-bag-bozumu-700.jpg"
+                 srcset="assets/img/foto/ada-bag-bozumu-700.jpg 700w, assets/img/foto/ada-bag-bozumu-1400.jpg 946w"
+                 sizes="(min-width: 900px) 21vw, 52vw"
+                 width="700" height="1515" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:ada.bagbozumu.alt" alt="">
+            <figcaption data-i18n="ada.bagbozumu"></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- eski baskı fotoğraflar -->
+      <div class="kap album">
+        <div class="album-ust">
+          <h3 class="album-baslik gor" data-i18n="album.baslik"></h3>
+          <p class="gor" data-i18n="album.p"></p>
+        </div>
+        <div class="album-ic">
+          <div class="album-sutun">
+          <figure class="album-foto gor">
+            <img src="assets/img/foto/album-yelken-700.jpg"
+                 srcset="assets/img/foto/album-yelken-700.jpg 700w, assets/img/foto/album-yelken-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="933" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.yelken.alt" alt="">
+            <figcaption data-i18n="album.yelken"></figcaption>
+          </figure>
+          <figure class="album-foto album-foto--dar gor">
+            <img src="assets/img/foto/album-cicekler-700.jpg"
+                 srcset="assets/img/foto/album-cicekler-700.jpg 700w, assets/img/foto/album-cicekler-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="502" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.cicekler.alt" alt="">
+            <figcaption data-i18n="album.cicekler"></figcaption>
+          </figure>
+          </div>
+          <div class="album-sutun">
+          <figure class="album-foto gor">
+            <img src="assets/img/foto/album-liman-700.jpg"
+                 srcset="assets/img/foto/album-liman-700.jpg 700w, assets/img/foto/album-liman-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="996" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.liman.alt" alt="">
+            <figcaption data-i18n="album.liman"></figcaption>
+          </figure>
+          <figure class="album-foto gor">
+            <img src="assets/img/foto/album-cift-700.jpg"
+                 srcset="assets/img/foto/album-cift-700.jpg 700w, assets/img/foto/album-cift-1400.jpg 946w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="492" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.cift.alt" alt="">
+            <figcaption data-i18n="album.cift"></figcaption>
+          </figure>
+          </div>
+          <div class="album-sutun">
+          <figure class="album-foto gor">
+            <img src="assets/img/foto/album-pencere-700.jpg"
+                 srcset="assets/img/foto/album-pencere-700.jpg 700w, assets/img/foto/album-pencere-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="525" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.pencere.alt" alt="">
+            <figcaption data-i18n="album.pencere"></figcaption>
+          </figure>
+          <figure class="album-foto album-foto--dar gor">
+            <img src="assets/img/foto/album-kiyi-700.jpg"
+                 srcset="assets/img/foto/album-kiyi-700.jpg 700w, assets/img/foto/album-kiyi-1400.jpg 1400w"
+                 sizes="(min-width: 900px) 30vw, 46vw"
+                 width="700" height="933" loading="lazy" decoding="async"
+                 data-i18n-attr="alt:album.kiyi.alt" alt="">
+            <figcaption data-i18n="album.kiyi"></figcaption>
+          </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -199,11 +319,11 @@
         <dl class="iletisim-liste gor">
           <div>
             <dt data-i18n="iletisim.eposta"></dt>
-            <dd><span class="eklenecek" data-i18n="iletisim.eklenecek"></span></dd>
+            <dd><a href="mailto:nesliyetiskin@gmail.com">nesliyetiskin@gmail.com</a></dd>
           </div>
           <div>
             <dt data-i18n="iletisim.instagram"></dt>
-            <dd><span class="eklenecek" data-i18n="iletisim.eklenecek"></span></dd>
+            <dd><a href="https://www.instagram.com/yetiskinneslihan/" target="_blank" rel="noopener">@yetiskinneslihan</a></dd>
           </div>
           <div>
             <dt data-i18n="iletisim.konum"></dt>
@@ -219,6 +339,7 @@
     <div class="kap alt-ic">
       <span class="cizim cizim--amblem" role="img" aria-label="ΤΕΝΕΔΟΣ"></span>
       <p class="alt-motto" data-i18n="alt.motto"></p>
+      <p class="alt-soz" data-i18n="hero.soz"></p>
       <div class="alt-satir">
         <span data-i18n="alt.telif"></span>
         <a href="#basa" data-i18n="alt.yukari"></a>
@@ -234,8 +355,8 @@
     <div class="detay-govde kap" id="detay-govde"></div>
   </dialog>
 
-  <script src="assets/js/olculer.js?v=4"></script>
-  <script src="assets/js/icerik.js?v=4"></script>
-  <script src="assets/js/site.js?v=4"></script>
+  <script src="assets/js/olculer.js?v=5"></script>
+  <script src="assets/js/icerik.js?v=5"></script>
+  <script src="assets/js/site.js?v=5"></script>
 </body>
 </html>

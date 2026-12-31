@@ -32,6 +32,126 @@ window.OLCULER = {
   897,
   2048
  ],
+ "assets/img/foto/ada-kizil-toprak-700.jpg": [
+  700,
+  646
+ ],
+ "assets/img/foto/ada-kizil-toprak-1400.jpg": [
+  1400,
+  1292
+ ],
+ "assets/img/foto/ada-turbin-fener-700.jpg": [
+  700,
+  1044
+ ],
+ "assets/img/foto/ada-turbin-fener-1400.jpg": [
+  945,
+  1410
+ ],
+ "assets/img/foto/ada-sokak-gece-700.jpg": [
+  700,
+  933
+ ],
+ "assets/img/foto/ada-sokak-gece-1400.jpg": [
+  1400,
+  1867
+ ],
+ "assets/img/foto/ada-kaya-sb-700.jpg": [
+  700,
+  987
+ ],
+ "assets/img/foto/ada-kaya-sb-1400.jpg": [
+  828,
+  1168
+ ],
+ "assets/img/foto/ada-uzum-700.jpg": [
+  700,
+  933
+ ],
+ "assets/img/foto/ada-uzum-1400.jpg": [
+  1400,
+  1867
+ ],
+ "assets/img/foto/ada-bag-bozumu-700.jpg": [
+  700,
+  1515
+ ],
+ "assets/img/foto/ada-bag-bozumu-1400.jpg": [
+  946,
+  2048
+ ],
+ "assets/img/foto/album-cift-700.jpg": [
+  700,
+  492
+ ],
+ "assets/img/foto/album-cift-1400.jpg": [
+  946,
+  665
+ ],
+ "assets/img/foto/album-pencere-700.jpg": [
+  700,
+  525
+ ],
+ "assets/img/foto/album-pencere-1400.jpg": [
+  1400,
+  1050
+ ],
+ "assets/img/foto/album-kiyi-700.jpg": [
+  700,
+  933
+ ],
+ "assets/img/foto/album-kiyi-1400.jpg": [
+  1400,
+  1867
+ ],
+ "assets/img/foto/album-liman-700.jpg": [
+  700,
+  996
+ ],
+ "assets/img/foto/album-liman-1400.jpg": [
+  1400,
+  1991
+ ],
+ "assets/img/foto/album-cicekler-700.jpg": [
+  700,
+  502
+ ],
+ "assets/img/foto/album-cicekler-1400.jpg": [
+  1400,
+  1004
+ ],
+ "assets/img/foto/album-yelken-700.jpg": [
+  700,
+  933
+ ],
+ "assets/img/foto/album-yelken-1400.jpg": [
+  1400,
+  1867
+ ],
+ "assets/img/arsiv/kanat-eseri/neslihan-ve-kanatlar-700.jpg": [
+  700,
+  416
+ ],
+ "assets/img/arsiv/kanat-eseri/neslihan-ve-kanatlar-1400.jpg": [
+  1125,
+  669
+ ],
+ "assets/img/arsiv/toprak-eserler/iki-eser-700.jpg": [
+  700,
+  394
+ ],
+ "assets/img/arsiv/toprak-eserler/iki-eser-1400.jpg": [
+  1400,
+  788
+ ],
+ "assets/img/arsiv/tenedos-2026/tisort-neslihan-700.jpg": [
+  700,
+  467
+ ],
+ "assets/img/arsiv/tenedos-2026/tisort-neslihan-1400.jpg": [
+  900,
+  600
+ ],
  "assets/img/arsiv/tenedos-2026/baski-siyah-portre-700.jpg": [
   700,
   1086

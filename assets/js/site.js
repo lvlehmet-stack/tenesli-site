@@ -6,7 +6,8 @@
   kok.classList.add('js');
 
   const METIN = window.METIN;
-  const ARSIV = (window.ARSIV || []).slice().sort((a, b) => (b.yil || 0) - (a.yil || 0));
+  // one: true olan kayıtlar başta; kalanlar yeniden eskiye
+  const ARSIV = (window.ARSIV || []).slice().sort((a, b) => (b.one ? 1 : 0) - (a.one ? 1 : 0) || (b.yil || 0) - (a.yil || 0));
   const OLC = window.OLCULER || {};
   const TASLAK = !!document.querySelector('.taslak-bant');
 
@@ -74,7 +75,7 @@
         <div class="kart-meta"><span>${esc(t('arsiv.tur.' + k.tur))}</span><span>${k.yil || ''}</span></div>
         <h3 class="kart-baslik">${esc(sec(k.baslik))}</h3>
         <p class="kart-alt">${esc(sec(k.alt))}</p>
-        <span class="kart-incele">${esc(t('arsiv.incele'))}<span class="ok-sag" aria-hidden="true"></span><span class="sayi">${sayi} ${esc(t('arsiv.gorsel'))}</span></span>
+        <span class="kart-incele">${esc(t('arsiv.incele'))}<span class="ok-sag" aria-hidden="true"></span><span class="sayi">${sayi} ${esc(t(sayi === 1 ? 'arsiv.gorsel.tek' : 'arsiv.gorsel'))}</span></span>
       </a>
     </li>`;
   }
@@ -117,13 +118,14 @@
   function detayCiz(id) {
     const k = ARSIV.find((x) => x.id === id);
     if (!k) return false;
-    const bilgiler = [{ anahtar: 'arsiv.yil', deger: String(k.yil || '') }].concat(k.bilgi || []);
+    const bilgiler = (k.yil ? [{ anahtar: 'arsiv.yil', deger: String(k.yil) }] : []).concat(k.bilgi || []);
+    const tekFoto = (k.gorseller || []).filter((g) => g.foto).length === 1;  // tek fotoğraf varsa tam genişlik
     const galeri = (k.gorseller || []).map((g) => {
       if (g.cizim) {
         const [w, h] = cizimOlcu(g.cizim);
         return `<figure class="galeri-cizim${w / h > 1.4 ? ' galeri-cizim--tam' : ''}">${cizimHtml(g.cizim, sec(g.alt))}</figure>`;
       }
-      return `<figure>${fotoHtml(g.foto, sec(g.alt), '(min-width: 900px) 30vw, 100vw')}<figcaption>${esc(sec(g.alt))}</figcaption></figure>`;
+      return `<figure${tekFoto ? ' class="galeri-tam"' : ''}>${fotoHtml(g.foto, sec(g.alt), tekFoto ? '(min-width: 900px) 60vw, 100vw' : '(min-width: 900px) 30vw, 100vw')}<figcaption>${esc(sec(g.alt))}</figcaption></figure>`;
     }).join('');
     govde.innerHTML = `
       <div class="detay-bilgi">
@@ -131,7 +133,7 @@
         <h2 id="detay-baslik">${esc(sec(k.baslik))}</h2>
         <p class="detay-alt">${esc(sec(k.alt))}</p>
         <p class="detay-ozet">${esc(sec(k.ozet))}</p>
-        <dl class="detay-bilgiler">${bilgiler.map((b) => `<div><dt>${esc(t(b.anahtar))}</dt><dd>${esc(sec(b.deger))}</dd></div>`).join('')}</dl>
+        ${bilgiler.length ? `<dl class="detay-bilgiler">${bilgiler.map((b) => `<div><dt>${esc(t(b.anahtar))}</dt><dd>${esc(sec(b.deger))}</dd></div>`).join('')}</dl>` : ''}
       </div>
       <div class="detay-galeri">${galeri}</div>`;
     return true;
